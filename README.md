@@ -1,15 +1,19 @@
 # AI Routing
 
-Windows x64용 AI Routing 공식 설치 파일입니다. Codex가 설치된 PC에서 사용하세요.
+A local routing service and desktop manager for Windows x64. Install the Codex desktop app first.
 
-[최신 버전 다운로드](https://github.com/xeterus96/ai-routing-releases/releases/latest/download/AI-Routing.exe) · [릴리스 및 검증 정보](https://github.com/xeterus96/ai-routing-releases/releases/latest)
+**[Download AI-Routing.exe](https://github.com/xeterus96/ai-routing-releases/releases/latest/download/AI-Routing.exe)** · [Release notes and checksums](https://github.com/xeterus96/ai-routing-releases/releases/latest)
 
-1. AI-Routing.exe를 열고 **설치**를 선택합니다.
-2. **계정 추가**로 사용할 계정을 연결하고 잔량 보호선을 확인합니다.
-3. 다음 버전부터 **업데이트** 버튼으로 서명과 SHA-256을 검증한 뒤 설치할 수 있습니다.
+1. Run **AI-Routing.exe** and select **Install** at the bottom right. No other download is required.
+2. Sign in when prompted. Use **Add account** for more accounts. Review **Use** and the five-hour and weekly reserves for each account.
+3. Open **Settings** (gear) to switch between English and Korean, or choose Light, Dark or System.
 
-계정 데이터는 각 PC에 보관합니다. 모델 호출에는 인터넷 연결과 이용 권한이 필요합니다. 프로그램 업데이트 검증용 서명은 Windows Authenticode 인증서와 다릅니다.
+Closing the manager leaves routing running. **Stop routing** pauses the service until you select **Restart** or sign in to Windows again. **Uninstall** removes AI Routing's installed files and private data. External services and Codex chats are kept.
+
+Select a message in the bottom bar for details. Diagnostic logs are stored in **airoutinglog** beside the executable. The updater checks the signed manifest, file size and SHA-256 before installation. This is separate from Windows Authenticode signing.
+
+This repository contains release information only. GitHub's automatically generated source archives contain this README. The two application assets are **AI-Routing.exe** and **update.json**. Account data stays on your PC. Model access requires a network connection and eligible accounts.
 
 [![Made with Slint](https://raw.githubusercontent.com/slint-ui/slint/master/logo/MadeWithSlint-logo-whitebg.png)](https://slint.dev/)
 
-OpenCodex · CLIProxyAPI · 경기천년제목 (경기도) · 라이선스 및 제3자 고지는 설치 폴더에 포함되어 있습니다.
+OpenCodex · CLIProxyAPI · Gyeonggi Title (Gyeonggi Province). Licenses and third-party notices are included in the installation.
