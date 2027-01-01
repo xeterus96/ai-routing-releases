@@ -1,21 +1,27 @@
 # AI Routing
 
-Local routing and account management for Windows x64. Install the Codex desktop app first.
+Manage your Codex accounts on Windows x64. Closing the manager leaves routing running.
 
-**[Download AI-Routing.exe](https://github.com/xeterus96/ai-routing-releases/releases/latest/download/AI-Routing.exe)** · [Release notes and checksums](https://github.com/xeterus96/ai-routing-releases/releases/latest)
+**[Download AI-Routing.exe](https://github.com/xeterus96/ai-routing-releases/releases/latest/download/AI-Routing.exe)** · [Release notes](https://github.com/xeterus96/ai-routing-releases/releases/latest)
 
-1. Run **AI-Routing.exe** and select **Install**. You only need the executable.
-2. Sign in when prompted. Use **Add account** for more accounts. Review **Use** and the five-hour and weekly reserves for each account.
-3. Open **Settings** to switch between English and Korean or choose Light, Dark or System.
+1. Install the Codex desktop app, then run **AI-Routing.exe**.
+2. Open the gear menu and choose **Install** under **App management**.
+3. Sign in. Use the person-plus button to add another account. Choose a model marked **(R)** in Codex.
 
-If you already use AI Routing, select **Update** in the manager when no requests are running or waiting. The updater verifies the signed manifest, file size and SHA-256 digest. This is separate from Windows Authenticode signing.
+## Account controls
 
-Open the installed app from the Start menu after updating from a 0.x release. Starting with 1.0, Update reopens the installed manager and also refreshes the EXE you launched if it matches a retained installation. Other downloads are left alone. Check the version in **Settings**.
+- **Reserve** sets how much of each quota to leave unused. A request already in progress can use more than expected.
+- **Use** lets the account take new requests. **Auto resume** lets it pick up interrupted work when possible.
+- **Auto cycle** runs a short check after a reset when the router is idle. It uses a small amount of quota even when **Use** is off.
 
-Closing the manager leaves routing running. **Stop routing** pauses the service until you select **Restart** or sign in to Windows again. **Uninstall** removes installed AI Routing files and private app data. External services and Codex chats are kept.
+Select **Usage share** to see all accounts. The chart counts tokens reported today, not subscription balances.
 
-Select a message in the status bar for details. Diagnostic logs are stored in **airoutinglog** beside the executable. Model access requires an internet connection and eligible accounts.
+## Updates and startup
 
-This repository contains release information only. The two application assets are **AI-Routing.exe** and **update.json**. GitHub's automatic source archives contain only this README.
+The router starts at Windows sign-in. To fix startup or shortcuts, open **Settings → Repair**. **Stop routing** pauses it until you select **Restart** or sign in to Windows again.
+
+The manager checks for updates when opened or restored from the tray. You can skip a version’s notification and still use **Settings → Update**. The updater checks the signed manifest, file size and SHA-256 digest. The executable has no Windows code signature.
+
+This repository holds release notes and downloads. GitHub’s automatic source archives contain only the README.
 
 <sub>[Credits](https://github.com/xeterus96/ai-routing-releases/blob/1b8634d47f856fcd3de0ebefc60f25d3e27ae211/README.md#L17) · Third-party notices are included in the installation.</sub>
