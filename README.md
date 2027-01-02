@@ -4,9 +4,13 @@ Manage your Codex accounts on Windows x64. Closing the manager leaves routing ru
 
 **[Download AI-Routing.exe](https://github.com/xeterus96/ai-routing-releases/releases/latest/download/AI-Routing.exe)** · [Release notes](https://github.com/xeterus96/ai-routing-releases/releases/latest)
 
-1. Install the Codex desktop app, then run **AI-Routing.exe**.
+1. Install the Codex desktop app, then run **AI-Routing.exe**. Read the terms, check the box and select **Confirm** on first launch.
 2. Open the gear menu and choose **Install** under **App management**.
 3. Sign in. Use the person-plus button to add another account. Choose a model marked **(R)** in Codex.
+
+The manager starts in Korean on Korean-language Windows systems and in English everywhere else. Settings remembers your language choice. Open **Settings → About** to read the terms and notices again.
+
+**Moving from 1.x:** Download 0.5.0 manually, open it, then select **Settings → Repair**. The old updater does not switch to a lower version number automatically.
 
 ## Account controls
 
